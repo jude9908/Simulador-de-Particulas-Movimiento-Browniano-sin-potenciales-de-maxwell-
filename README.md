@@ -18,8 +18,42 @@ Simulador_V1.3/
         ├── controller.py    # Controlador de la simulación y temporizadores
         ├── export.py        # Exportador a CSV y PNG
         ├── core/            # Motor físico, geometría, colisiones y estado
-        └── ui/              # Interfaz gráfica PySide6 (ventanas, controles, gráficas)
+        └── ui/              # Interfaz gráfica PySide6 (ventanas, controles, gráficas)"
+```
+## Requisitos del Sistema y Dependencias
 
+Para ejecutar el **Simulador de Partículas, asegúrate de contar con los siguientes requisitos:
+1. Requisitos de Software
+- **Python:** Versión 3.9 o superior.
+- **Sistema Operativo:** Linux (probado en Fedora / Ubuntu), Windows 10/11 o macOS.
+
+2. Dependencias de Python (`requirements.txt`)
+Las librerías principales del proyecto son:
+
+- `PySide6>=6.5.0` (Interfaz gráfica de usuario basada en Qt6)
+- `numpy>=1.24.0` (Cálculos numéricos y vectores de partículas)
+- `pyqtgraph>=0.13.0` (Renderizado acelerado de gráficas estadísticas)
+- `PyOpenGL>=3.1.6` (Renderizado 3D de esferas y trayectorias)
+
+3. Para entorno Virtual 
+- Crear el entorno virtual: `python3 -m venv venv`
+- Activar en Linux / macOS: `source venv/bin/activate`
+- Activar en Windows: `venv\Scripts\activate`
+
+4. Instalación y Ejecución
+- Instalar dependencias desde la raíz del proyecto: `pip install -r requirements.txt`
+- Ejecutar la aplicación: `python main.py` (o el punto de entrada correspondiente de tu paquete `simulator`)
+
+---
+
+Instalación Rápida
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/jude9908/Simulador-de-Particulas-Movimiento-Browniano-sin-potenciales-de-maxwell-.git](https://github.com/jude9908/Simulador-de-Particulas-Movimiento-Browniano-sin-potenciales-de-maxwell-.git)
+   cd Simulador-de-Particulas-Movimiento-Browniano-sin-potenciales-de-maxwell-
+
+```[cite: 2, 6, 7]
 DEFINICIONES:
 Magnitud / Concepto                    Formula usada                                                   Notas / Definicion
 ---------------------------------------------------------------------------------------------------------------------------------------------------
